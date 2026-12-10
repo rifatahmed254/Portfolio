@@ -1,0 +1,28 @@
+/* ===== Theme =====
+   Change these colours to re-theme the whole site. */
+:root {
+  --accent: #D4F06A;        /* lime: buttons, highlights */
+  --violet: #9A8CFF;        /* section labels, second highlight */
+  --violet-strong: #8B7CFF; /* photo frame, contact box */
+  --pink: #F0A6E0;          /* third highlight */
+  --bg: #121214;            /* page background */
+  --card: #1C1C21;          /* card background */
+  --line: #2E2E37;          /* borders */
+  --text: #F4F4F6;          /* main text */
+  --muted: #B4B4BE;         /* secondary text */
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); }
+img { max-width: 100%; }
+
+a { color: var(--accent); }
+a:hover { opacity: 0.88; }
+
+.fill-accent { fill: var(--accent); }
+.stroke-accent { stroke: var(--accent); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
